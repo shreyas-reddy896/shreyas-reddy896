@@ -1,3 +1,11 @@
+# Hi 👋, I'm Shreyas
+
+🚀 Aspiring Machine Learning Engineer | Data Engineer | AI Systems Enthusiast 
+
+📄 **Resume:**  
+[Download Here](https://github.com/shreyas-reddy896/shreyas-reddy896/blob/main/Shreyas_Reddy_Resume.pdf)
+
+---
 💫 About Me:
 ---------------------------------------------------------------------------------------------------------------
 🔭 I’m currently working on machine learning projects regarding traffic flow prediction and MEDGAN.
